@@ -1,0 +1,7 @@
+{
+  "name": "EduSphere SMS",
+  "description": "A comprehensive, modern school management system supporting administrative, academic, and financial operations with role-based dashboards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
